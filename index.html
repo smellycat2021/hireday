@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HireDay | Caregiver recruiting for SF home care agencies</title>
+<meta name="description" content="HireDay finds and screens caregivers for San Francisco home care agencies and sends interview-ready candidates. First 3 hires free, then $400 per caregiver who starts.">
+<link rel="canonical" href="https://hireday.care/">
+<style>
+  :root {
+    --ink: #1f2a2e;
+    --muted: #55656b;
+    --accent: #1f7a6a;
+    --accent-dark: #17594d;
+    --soft: #eef6f3;
+    --line: #dbe5e2;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 18px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header.nav { border-bottom: 1px solid var(--line); }
+  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+  .logo span { color: var(--accent); }
+  .nav a.small { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 16px; }
+  section { padding: 64px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .hero { background: var(--soft); padding: 88px 0 80px; border-top: none; }
+  h1 { font-size: clamp(34px, 5vw, 50px); line-height: 1.15; margin: 0 0 20px; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(26px, 3.5vw, 34px); line-height: 1.2; margin: 0 0 24px; letter-spacing: -0.01em; }
+  p { margin: 0 0 16px; }
+  .lead { font-size: 21px; color: var(--muted); max-width: 680px; }
+  .btn {
+    display: inline-block; margin-top: 12px; padding: 15px 28px;
+    background: var(--accent); color: #fff; text-decoration: none;
+    font-weight: 600; border-radius: 8px; font-size: 18px;
+  }
+  .btn:hover, .btn:focus { background: var(--accent-dark); }
+  .under-btn { font-size: 15px; color: var(--muted); margin-top: 12px; }
+  .callout { background: var(--soft); border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; }
+  ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 24px; }
+  ol.steps li { counter-increment: step; position: relative; padding-left: 60px; }
+  ol.steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 0;
+    width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: #fff;
+    font-weight: 700; display: flex; align-items: center; justify-content: center;
+  }
+  ul.offer { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 14px; }
+  ul.offer li { padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; }
+  ul.offer strong { display: block; }
+  .note { color: var(--muted); }
+  .about { display: grid; grid-template-columns: 180px 1fr; gap: 32px; align-items: start; }
+  .photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; }
+  /* PLACEHOLDER styling: easy to spot until you replace it */
+  .placeholder {
+    background: #fff7d6; border: 2px dashed #d4a800; color: #7a5d00;
+    font-size: 15px; font-weight: 600; padding: 4px 8px; border-radius: 4px;
+  }
+  .photo.placeholder { display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; border-radius: 50%; }
+  .contact { text-align: center; }
+  .email { font-size: 24px; font-weight: 700; }
+  .email a { color: var(--accent); text-decoration: none; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 15px; color: var(--muted); text-align: center; }
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    section { padding: 48px 0; }
+    .hero { padding: 56px 0; }
+    .about { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#">Hire<span>Day</span></a>
+    <a class="small" href="mailto:hireday@tutu.casa">hireday@tutu.casa</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Hire caregivers faster. Pay only when they start.</h1>
+    <p class="lead">HireDay finds, contacts and screens caregivers for home care agencies in San Francisco, then sends you candidates who are ready to interview. Your first 3 hires are free.</p>
+    <a class="btn" href="mailto:hireday@tutu.casa">Email us</a>
+    <p class="under-btn">Not a caregiver list. Screened, interview-ready candidates.</p>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap">
+    <h2>Recruiting help for small home care agencies</h2>
+    <p>Good caregivers apply to several agencies and usually go with the first one who calls back. Most small agencies don't have time to reply at 9 PM on a Saturday, chase no-shows, or follow up on registration and Live Scan.</p>
+    <p>HireDay does that work for you. We reply to applicants within minutes, day or night, ask your screening questions, and book the ones who fit into your interview calendar. You still interview and decide who to hire.</p>
+    <p class="callout"><strong>This is not a caregiver list.</strong> You won't get a spreadsheet of names to call. You get screened candidates who are ready to interview, and you only pay when one starts working.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>We find and contact caregivers.</strong> We reply to everyone who applies to your job posts within minutes, including nights and weekends, and reach out to past applicants when you're short.</li>
+      <li><strong>We screen them for you.</strong> We ask the questions you care about: availability, neighborhoods, car, experience and Home Care Aide registration.</li>
+      <li><strong>You interview the ones who fit.</strong> Interview-ready candidates are booked on your calendar with reminders. After you hire, we follow up on paperwork until their first shift.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="offer">
+  <div class="wrap">
+    <h2>Your first 3 hires are free</h2>
+    <ul class="offer">
+      <li><strong>First 3 hires free, a $1,200 value.</strong> If a caregiver doesn't start, you pay nothing.</li>
+      <li><strong>After that, $400 per caregiver who starts.</strong> Nothing for applicants who don't.</li>
+      <li><strong>No setup fee and no monthly fee.</strong> It works alongside the job posts you already run.</li>
+      <li><strong>Your applicants stay yours.</strong> Their information belongs to your agency and is never shared with other agencies.</li>
+    </ul>
+    <p class="note">HireDay is new, and we're starting with a small group of San Francisco agencies so we can give each one close attention.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Who's behind HireDay</h2>
+    <div class="about">
+      <!-- Photo: put a square photo named na.jpeg in the same folder as this file. -->
+      <img class="photo" src="na.jpeg" alt="Na, founder of HireDay">
+      <div>
+        <p>Hi, I'm Na, the founder of HireDay. I'm based in San Francisco, and I started HireDay after talking with local home care agency owners about how hard it is to find and keep good caregivers.</p>
+        <p>Before HireDay, I spent more than 10 years as a software engineer at Google, Meta and Plaid, building products that millions of people use every day, including payments. Now I'm putting that experience to work for local agencies, so you can hire good caregivers faster and spend more of your time on your clients.</p>
+        <p>When you work with HireDay, you work with me directly. If something isn't working, you can email me and I'll fix it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p>A 15-minute call is enough to see if HireDay fits your agency. Email us and we'll reply the same day.</p>
+    <p class="email"><a href="mailto:hireday@tutu.casa">hireday@tutu.casa</a></p>
+    <a class="btn" href="mailto:hireday@tutu.casa">Email us</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">HireDay · Caregiver recruiting for home care agencies · San Francisco, CA · hireday.care</div>
+</footer>
+
+</body>
+</html>
